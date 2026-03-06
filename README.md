@@ -1,7 +1,17 @@
 ![Python](https://img.shields.io/badge/python-3.11+-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Streamlit](https://img.shields.io/badge/dashboard-streamlit-red)
-
+![Nasdaq](https://img.shields.io/badge/NASDAQ-AI%20TeraCap-blue)
+![S&P500](https://img.shields.io/badge/S&P%20500-Market%20Tracked-green)
+![Semiconductors](https://img.shields.io/badge/Semiconductors-AI%20Infrastructure-orange)
+![NVDA](https://img.shields.io/badge/NVDA-AI%20Compute-darkgreen)
+![AMD](https://img.shields.io/badge/AMD-GPU%20Acceleration-red)
+![TSM](https://img.shields.io/badge/TSM-Semiconductor%20Fabrication-blue)
+![ASML](https://img.shields.io/badge/ASML-Lithography-purple)
+![Python](https://img.shields.io/badge/python-3.11+-blue)
+![Streamlit](https://img.shields.io/badge/dashboard-streamlit-red)
+![Nasdaq API](https://img.shields.io/badge/data-nasdaq%20api-lightblue)
+![Bloomberg](https://img.shields.io/badge/data-bloomberg-black)
 # AI TeraCap Market Intelligence Engine
 
 Institutional-grade **AI financial analytics platform** designed to monitor and model the world's largest **AI and semiconductor mega-cap companies**.
